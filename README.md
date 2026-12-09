@@ -32,6 +32,22 @@ Compare baseline experiments with photometric, geometric, occlusion and mixed-sa
 
 These are thesis-reported capsule-category results, not full-dataset averages or newly reproduced measurements. The complete reported table is available in the CSV. Some VisA PatchCore entries duplicate MVTec values; the original notebook also contains duplicated outputs and a final cell that uses MVTec rather than VisA. Treat those entries as unresolved, not independently validated findings. Cutout and GridMask rows are reported in the thesis but corresponding runs have not been established in the supplied notebooks.
 
+## Qualitative results
+
+The following original figures are reproduced from the thesis, Chapter 6, page 47 (Figures 6.3 and 6.4). Both show the MVTec AD capsule class.
+
+### PatchCore
+
+![PatchCore original images, ground-truth masks and anomaly heatmaps](results/visualizations/patchcore_mvtec.png)
+
+*Figure 6.3 — Top: input images; middle: ground-truth masks; bottom: predicted heatmaps.*
+
+### PaDiM
+
+![PaDiM capsule examples](results/visualizations/padim_mvtec.png)
+
+*Figure 6.4 — Examples illustrating spatial localization limitations, as described in the thesis.*
+
 ## Getting started
 
 Use an isolated Python environment. The original notebooks specify Anomalib 2.0.0b2, NumPy below 2.0 and timm 1.0.10. The reconstructed dependency list is not a tested lockfile.
