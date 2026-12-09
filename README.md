@@ -97,3 +97,7 @@ This repository is a curated archive of the available thesis notebooks, not a co
 
 Bachelor’s thesis research (2025) · [GitHub profile](https://github.com/fares-lan)
 
+
+## Third-party materials
+
+See [Third-party notices](THIRD_PARTY_NOTICES.md) for dataset attribution, software licenses and outstanding publication considerations. The MVTec-derived figures are subject to CC BY-NC-SA 4.0.
