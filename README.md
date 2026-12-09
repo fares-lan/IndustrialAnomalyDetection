@@ -1,5 +1,7 @@
 # Industrial Anomaly Detection
 
+![Python](https://img.shields.io/badge/Python-3776AB) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C) ![Anomalib](https://img.shields.io/badge/Anomalib-5368A6) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626) ![Computer%20Vision](https://img.shields.io/badge/Computer%20Vision-555555)
+
 Bachelor’s thesis research: **Analysis of methods for detecting anomalies in images**, TU Dortmund University (2025). Author: Fares Landoulsi.
 
 ## Overview
@@ -31,6 +33,17 @@ Compare baseline experiments with photometric, geometric, occlusion and mixed-sa
 | PaDiM / VisA | 0.6303 | 0.9374 |
 
 These are thesis-reported capsule-category results, not full-dataset averages or newly reproduced measurements. The complete reported table is available in the CSV. Some VisA PatchCore entries duplicate MVTec values; the original notebook also contains duplicated outputs and a final cell that uses MVTec rather than VisA. Treat those entries as unresolved, not independently validated findings. Cutout and GridMask rows are reported in the thesis but corresponding runs have not been established in the supplied notebooks.
+
+### Baseline performance comparison
+
+| Model / dataset | Baseline image AUROC |
+|---|---|
+| PatchCore / MVTec AD | `████████████████████` 97.69% |
+| PaDiM / MVTec AD | `█████████████████░░░` 86.60% |
+| PatchCore / VisA | `██████████████░░░░░░` 71.83% |
+| PaDiM / VisA | `█████████████░░░░░░░` 63.03% |
+
+Higher is better. These are historical thesis-reported capsule-category measurements, not newly reproduced results.
 
 ## Qualitative results
 
@@ -71,4 +84,16 @@ This repository is a curated archive of the available thesis notebooks, not a co
 - Anomalib: https://github.com/openvinotoolkit/anomalib
 - PatchCore: Roth et al., Towards Total Recall in Industrial Anomaly Detection (2022).
 - PaDiM: Defard et al., PaDiM: a Patch Distribution Modeling Framework for Anomaly Detection and Localization (2021).
+- MVTec AD dataset: https://www.mvtec.com/company/research/datasets/mvtec-ad
+- VisA dataset: https://github.com/amazon-science/spot-diff
+- PatchCore paper: https://arxiv.org/abs/2106.08265
+- PaDiM paper: https://arxiv.org/abs/2011.08785
+- PyTorch: https://pytorch.org/
 - Original tutorial references are retained in the notebooks.
+
+## Author
+
+**Fares Landoulsi** — B.Sc. Computer Science, TU Dortmund University.
+
+Bachelor’s thesis research (2025) · [GitHub profile](https://github.com/fares-lan)
+
